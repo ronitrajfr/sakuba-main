@@ -1,0 +1,25 @@
+{
+  "name": "@sakuba-main/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@sakuba-main/db": "workspace:*",
+    "@sakuba-main/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@sakuba-main/config": "workspace:*",
+    "typescript": "^6"
+  }
+}
